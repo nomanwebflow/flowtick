@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailed Time Tracker</title>
+    <link rel="stylesheet" href="/src/popup.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="header">
+            <div class="logo-area">
+                <img src="icons/48.png" alt="Logo" class="logo">
+                <h1>Webflow Tracker</h1>
+            </div>
+            <div class="status-badge" id="status-badge">
+                <span class="status-dot"></span>
+                <span class="status-text">Idle</span>
+            </div>
+        </div>
+
+        <main class="projects-section">
+            <div class="timer-card">
+                <div class="timer-label">Total Time</div>
+                <div class="time-display">
+                    <div class="time-unit">
+                        <span id="hours">00</span>
+                        <span class="unit-label">h</span>
+                    </div>
+                    <div class="time-sep">:</div>
+                    <div class="time-unit">
+                        <span id="minutes">00</span>
+                        <span class="unit-label">m</span>
+                    </div>
+                </div>
+                <div class="sub-time">
+                    <span id="seconds">00</span> seconds
+                </div>
+            </div>
+
+            <div class="tabs-container">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="projects">Projects</button>
+                    <button class="tab-btn" data-tab="daily">Daily Breakdown</button>
+                </div>
+                <div class="tabs-content">
+                    <div id="projects-tab" class="tab-panel active">
+                        <div class="section-label">Projects</div>
+                        <div id="projects-list" class="projects-list">
+                            <!-- Projects will be injected here -->
+                        </div>
+                    </div>
+                    <div id="daily-tab" class="tab-panel">
+                        <div class="section-label">Daily Breakdown</div>
+                        <div id="daily-list" class="daily-list">
+                            <!-- Daily breakdown will be injected here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-actions">
+                <button id="sync-btn" class="secondary-btn" title="Sync from Convex Cloud">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" x2="12" y1="3" y2="15" />
+                    </svg>
+                    <span>Sync</span>
+                </button>
+            </div>
+        </footer>
+    </div>
+    <script type="module" src="/src/popup.js"></script>
+</body>
+
+</html>

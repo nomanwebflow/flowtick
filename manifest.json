@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Webflow Time Tracker",
+  "version": "1.0.1",
+  "description": "Tracks time spent in the Webflow Designer.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "idle",
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.webflow.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "src/icons/16.png",
+      "48": "src/icons/48.png",
+      "128": "src/icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "src/icons/16.png",
+    "48": "src/icons/48.png",
+    "128": "src/icons/128.png"
+  },
+  "chrome_url_overrides": {},
+  "web_accessible_resources": []
+}
